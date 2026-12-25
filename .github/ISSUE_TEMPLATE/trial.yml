@@ -1,0 +1,46 @@
+name: 申请试用 SameDisc · Request a trial
+description: 申请 macOS 原生版试用 · Request access to the native Mac version.
+title: "[Trial] SameDisc for macOS"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这是公开申请。** GitHub 用户名和所选答案会公开显示。请保留默认标题，不要提供联系方式、真实文件名、日志或光盘内容。维护者会在此回复，提交后不会自动下载。
+
+        **This request is public.** Your GitHub username and choices will be visible. Keep the default title and omit personal details or files. A maintainer will follow up here.
+  - type: dropdown
+    id: mac
+    attributes:
+      label: Mac 类型 · Mac type
+      description: 当前试用版需要 Apple Silicon 和 macOS 13 或更新版本。
+      options:
+        - Apple Silicon · macOS 13+
+        - Apple Silicon · macOS 12 or earlier
+        - Intel Mac
+        - 不确定 · Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: interest
+    attributes:
+      label: 想体验的功能 · What would you like to try?
+      multiple: true
+      options:
+        - 无光驱文件演示 · File demo
+        - 多次追加文件 · Multisession burning
+        - 批量整理目录 · Organizing files and folders
+        - 恢复旧版与校验 · Recovery and verification
+        - Windows 或 Nero 兼容性 · Windows or Nero compatibility
+    validations:
+      required: true
+  - type: dropdown
+    id: media
+    attributes:
+      label: 盘型（选填）· Disc type (optional)
+      multiple: true
+      options:
+        - CD-R
+        - DVD-R
+        - DVD+R
+        - 暂无光驱或光盘 · No drive or disc yet
+        - 其他或不确定 · Other or not sure

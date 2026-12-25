@@ -4,7 +4,7 @@
 
 SameDisc is a terminal app for macOS. Drag files into the window, review the changes and burn the next session. Old and new files appear together without burning the original files again.
 
-Some offices require staff to **exchange files on disc**. A colleague burns a report on Windows. You add your review notes to the same disc on your Mac, then hand it back. Your colleague can open both files on Windows.
+Sometimes we need to share work files between a Mac and a Windows PC using a disc. A colleague burns a report on Windows. You add your review notes to the same disc on your Mac, then hand it back. Your colleague can open both files on Windows.
 
 **[Request a trial](https://github.com/placenameday/SameDisc-Trial/issues/new?template=trial.yml)** · [简体中文](README.md) · Swift R19 · Apple Silicon · macOS 13+
 

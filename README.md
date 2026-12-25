@@ -4,7 +4,7 @@
 
 SameDisc 是一款在 Mac 终端里使用的光盘续刻工具。把新文件拖进窗口，核对后刻录。新旧文件会出现在同一份目录里，原来的文件不用重刻。
 
-有些单位规定，**办公文件必须用光盘交换**。同事在 Windows 上刻好报表，你在 Mac 上把审核意见追加到同一张盘。交回去后，同事就能在 Windows 上打开这两份文件。
+有些时候，我们需要用光盘在 Mac 和 Windows 之间交换办公文件。同事在 Windows 上刻好报表，你在 Mac 上把审核意见追加到同一张盘。交回去后，同事就能在 Windows 上打开这两份文件。
 
 **[申请试用](https://github.com/placenameday/SameDisc-Trial/issues/new?template=trial.yml)**　·　[English](README.en.md)　·　Swift R19　·　Apple Silicon Mac　·　macOS 13+
 

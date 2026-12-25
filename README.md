@@ -4,11 +4,13 @@
 
 SameDisc 是一款在 Mac 终端里使用的光盘续刻工具。把新文件拖进窗口，核对后刻录。新旧文件会出现在同一份目录里，原来的文件不用重刻。
 
+有些单位规定，**办公文件必须用光盘交换**。同事在 Windows 上刻好报表，你在 Mac 上把审核意见追加到同一张盘。交回去后，同事就能在 Windows 上打开这两份文件。
+
 **[申请试用](https://github.com/placenameday/SameDisc-Trial/issues/new?template=trial.yml)**　·　[English](README.en.md)　·　Swift R19　·　Apple Silicon Mac　·　macOS 13+
 
-![SameDisc 文件演示。光盘里已有 8 个文件，新加入的 Day 03.jpg 和 Day 04.jpg 标为绿色的 + Add。](assets/edit.png)
+![光盘里已有 8 个文件，新加入的 Day 03.jpg 和 Day 04.jpg 标为绿色的 + Add。](assets/edit.png)
 
-## 从 Windows 到 Mac，再回到 Windows
+## 把旅行照片补到同一张盘里
 
 假设你在 Windows 上把旅行前两天的照片刻进了一张 CD-R。回家后，第三天和第四天的照片还在 Mac 上。这张盘还没封盘，剩余空间也够，就可以接着用。
 
@@ -24,9 +26,7 @@ SameDisc 是一款在 Mac 终端里使用的光盘续刻工具。把新文件拖
 
 在 Mac 上重新打开这张盘，顶部显示 `2 sessions · 10 files`。四天的照片已经排在一起。
 
-![在 Mac 上重新打开演示盘，顶部显示 2 次刻录、10 个文件，Day 01.jpg 到 Day 04.jpg 在同一目录。](assets/result.png)
-
-*图中是 SameDisc 的文件演示。同一张演示盘从 8 个文件变成 10 个。演示时用 `Apply` 保存到本地，无需光驱。*
+![在 Mac 上重新打开光盘，顶部显示 2 次刻录、10 个文件，Day 01.jpg 到 Day 04.jpg 在同一目录。](assets/result.png)
 
 **换回 Windows**，用资源管理器打开光盘，同样能看到这四天的照片。下次有新照片，可以用 Nero 继续追加，也可以把盘带回 Mac。
 
@@ -52,7 +52,7 @@ SameDisc 是一款在 Mac 终端里使用的光盘续刻工具。把新文件拖
 
 ## 申请试用
 
-[填写试用申请](https://github.com/placenameday/SameDisc-Trial/issues/new?template=trial.yml)　登录 GitHub，选一下 Mac 类型和想体验的功能。盘型选填，没有光驱也可以申请文件演示。
+[填写试用申请](https://github.com/placenameday/SameDisc-Trial/issues/new?template=trial.yml)　登录 GitHub，选一下 Mac 类型和想体验的功能。盘型选填。
 
 申请会生成一条**公开的 GitHub Issue**。用户名和所选答案对所有人可见。请勿提交联系方式、设备序列号、真实文件名、截图、日志或光盘内容。维护者会在原申请里回复。试用由人工安排，源码和安装包暂不公开。
 

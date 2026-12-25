@@ -26,7 +26,6 @@ body:
       label: 想体验的功能 · What would you like to try?
       multiple: true
       options:
-        - 无光驱文件演示 · File demo
         - 多次追加文件 · Multisession burning
         - 批量整理目录 · Organizing files and folders
         - 恢复旧版与校验 · Recovery and verification
@@ -42,5 +41,4 @@ body:
         - CD-R
         - DVD-R
         - DVD+R
-        - 暂无光驱或光盘 · No drive or disc yet
         - 其他或不确定 · Other or not sure

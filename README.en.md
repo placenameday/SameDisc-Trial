@@ -4,11 +4,13 @@
 
 SameDisc is a terminal app for macOS. Drag files into the window, review the changes and burn the next session. Old and new files appear together without burning the original files again.
 
+Some offices require staff to **exchange files on disc**. A colleague burns a report on Windows. You add your review notes to the same disc on your Mac, then hand it back. Your colleague can open both files on Windows.
+
 **[Request a trial](https://github.com/placenameday/SameDisc-Trial/issues/new?template=trial.yml)** · [简体中文](README.md) · Swift R19 · Apple Silicon · macOS 13+
 
-![SameDisc file demo showing eight files on a CD-R and two new photos marked + Add.](assets/edit.png)
+![SameDisc showing eight files on a CD-R and two new photos marked + Add.](assets/edit.png)
 
-## One disc, two computers
+## Add the rest of your travel photos
 
 You burned the first two days of a trip to a CD-R on Windows. The photos from days three and four are on your Mac. If the disc is still open for writing, you can add the rest of the trip to the same disc.
 
@@ -25,8 +27,6 @@ Open the disc in SameDisc and drag the two photos from Finder into the terminal.
 Reopen the disc on your Mac. The header now reads `2 sessions · 10 files`, with photos from all four days listed together.
 
 ![The disc reopened in SameDisc on the Mac showing two sessions, ten files and all four days in one directory.](assets/result.png)
-
-*These screens show the SameDisc file demo. The disc grows from eight files to ten. In the demo, `Apply` saves changes locally without an optical drive.*
 
 **Back on Windows**, open the disc in File Explorer to see the same four days together. Add more photos with Nero or bring the disc back to your Mac.
 
@@ -52,6 +52,6 @@ No. The file disappears from the latest directory, but earlier sessions still co
 
 ## Request a trial
 
-[Open the trial form](https://github.com/placenameday/SameDisc-Trial/issues/new?template=trial.yml) with your GitHub account. Select your Mac type and what you want to try. Disc type is optional. You can request the file demo without a drive.
+[Open the trial form](https://github.com/placenameday/SameDisc-Trial/issues/new?template=trial.yml) with your GitHub account. Select your Mac type and what you want to try. Disc type is optional.
 
 Your request creates a **public GitHub issue**. Everyone can see your username and answers. Please omit contact details, serial numbers, real filenames, screenshots, logs and disc contents. A maintainer will reply in the issue and arrange trials individually. Source code and installers are private.
